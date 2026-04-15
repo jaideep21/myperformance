@@ -1,0 +1,11 @@
+# JMeter logs
+*.log
+
+# Test Results
+results/
+*.jtl
+*.csv (if it's an output result)
+
+# JMeter temporary files
+bin/
+report/
